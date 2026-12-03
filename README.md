@@ -1,7 +1,7 @@
 # build-kit
 
 Personal Claude Code plugin: React Bits + MotionSites MCP servers and site-building notes.
-Needs Node.js on the machine. The `.mcp.json` uses `cmd /c npx` for Windows; on Mac/Linux change it to `"command": "npx", "args": ["-y", "reactbits-dev-mcp-server"]`. MotionSites is a claude.ai connector, so it follows the Claude account by itself.
+Needs Node.js on the machine. The `.mcp.json` uses `cmd /c npx` for Windows; on Mac/Linux change it to `"command": "npx", "args": ["-y", "reactbits-dev-mcp-server"]`. MotionSites asks for a MotionSites sign-in once per machine. (Custom connectors are disabled on the claude.ai org account, which is why MotionSites lives in this plugin.)
 
 ## Set up on a new machine
 1. Install Node.js and Git, then sign in to GitHub (repo is private): `gh auth login --web` and `gh auth setup-git`.
