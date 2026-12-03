@@ -3,6 +3,10 @@
     "reactbits": {
       "command": "cmd",
       "args": ["/c", "npx", "-y", "reactbits-dev-mcp-server"]
+    },
+    "motionsites": {
+      "type": "http",
+      "url": "https://studio.motionsites.ai/api/mcp"
     }
   }
 }

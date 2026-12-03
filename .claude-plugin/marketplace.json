@@ -5,7 +5,7 @@
     {
       "name": "build-kit",
       "source": "./plugins/build-kit",
-      "description": "React Bits components + site-building notes for Claude Code"
+      "description": "React Bits + MotionSites for building sites in Claude Code"
     }
   ]
 }

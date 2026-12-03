@@ -14,7 +14,7 @@ description: Use when building websites, landing pages, animated UIs or React pr
   then run `npx shadcn@latest add @react-bits/<Component>-<JS|TS>-<CSS|TW>`, e.g. `@react-bits/SplitText-TS-TW`.
 
 ## MotionSites AI
-- Connected as a claude.ai connector (`motionsites`): design library, prompts, video backgrounds, Studio projects.
+- The `motionsites` MCP server (from this plugin, https://studio.motionsites.ai/api/mcp; sign in with the MotionSites account on first use): design library, prompts, video backgrounds, Studio projects.
 - Follow the connector's own instructions (find_designs -> show_designs, etc.).
 
 ## Machine preferences
