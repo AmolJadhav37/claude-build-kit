@@ -1,0 +1,11 @@
+{
+  "name": "amol-kit",
+  "owner": { "name": "amol" },
+  "plugins": [
+    {
+      "name": "build-kit",
+      "source": "./plugins/build-kit",
+      "description": "React Bits components + site-building notes for Claude Code"
+    }
+  ]
+}
